@@ -1,0 +1,5 @@
+obligé de créer des variables pour mettre les listes parce qu'il ne peut pas aller chercher des éléments aléatoires dans la liste 
+mdp += c'est pour prendre des élément dans les listes que j'ai créé
+j'ai préféré mettre "choices" plutôt que "sample" parce que les répétions me dérange pas et la différence de syntaxe c'est le "k=…" qu'on doit préciser avec le nombre d'élément que je veux prendre
+random.shuffle c'est pour tout mélanger 
+et ".join(mdp) c'est pour tout ajouter a ma liste vide
